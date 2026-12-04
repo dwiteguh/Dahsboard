@@ -1,0 +1,2234 @@
+[
+  {
+    "id": 1,
+    "tanggal": "2026-10-01",
+    "tipe_transaksi": "pemasukan",
+    "kategori": "sisa bulan lalu",
+    "metode_bayar": "mbanking",
+    "keterangan": "sisa",
+    "nominal": 200000
+  },
+  {
+    "id": 2,
+    "tanggal": "2026-10-01",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "nasi padang",
+    "nominal": 13000
+  },
+  {
+    "id": 3,
+    "tanggal": "2026-10-01",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 4,
+    "tanggal": "2026-10-01",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "makan malem",
+    "nominal": 15000
+  },
+  {
+    "id": 5,
+    "tanggal": "2026-10-02",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "pulsa",
+    "metode_bayar": "saldo",
+    "keterangan": "paket data",
+    "nominal": 50000
+  },
+  {
+    "id": 6,
+    "tanggal": "2026-10-02",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 7,
+    "tanggal": "2026-10-02",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "qris",
+    "keterangan": "nasi padang",
+    "nominal": 13000
+  },
+  {
+    "id": 8,
+    "tanggal": "2026-10-02",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "jajan",
+    "metode_bayar": "qris",
+    "keterangan": "jajan",
+    "nominal": 10000
+  },
+  {
+    "id": 9,
+    "tanggal": "2026-10-02",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "qris",
+    "keterangan": "warteg",
+    "nominal": 15000
+  },
+  {
+    "id": 10,
+    "tanggal": "2026-10-03",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "gorengan",
+    "metode_bayar": "cash",
+    "keterangan": "gorengan",
+    "nominal": 5000
+  },
+  {
+    "id": 11,
+    "tanggal": "2026-10-03",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "jajan",
+    "metode_bayar": "cash",
+    "keterangan": "warung madura",
+    "nominal": 5000
+  },
+  {
+    "id": 12,
+    "tanggal": "2026-10-03",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "qris",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 13,
+    "tanggal": "2026-10-03",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "makan siang",
+    "nominal": 20000
+  },
+  {
+    "id": 14,
+    "tanggal": "2026-10-03",
+    "tipe_transaksi": "pemasukan",
+    "kategori": "grab",
+    "metode_bayar": "saldo",
+    "keterangan": "grab",
+    "nominal": 250000
+  },
+  {
+    "id": 15,
+    "tanggal": "2026-10-04",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "gorengan",
+    "metode_bayar": "cash",
+    "keterangan": "gorengan",
+    "nominal": 5000
+  },
+  {
+    "id": 16,
+    "tanggal": "2026-10-04",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "jajan",
+    "metode_bayar": "cash",
+    "keterangan": "warung madura",
+    "nominal": 5000
+  },
+  {
+    "id": 17,
+    "tanggal": "2026-10-04",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "nasi padang",
+    "nominal": 15000
+  },
+  {
+    "id": 18,
+    "tanggal": "2026-10-04",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 19,
+    "tanggal": "2026-10-04",
+    "tipe_transaksi": "pemasukan",
+    "kategori": "grab",
+    "metode_bayar": "saldo",
+    "keterangan": "grab",
+    "nominal": 180000
+  },
+  {
+    "id": 20,
+    "tanggal": "2026-10-05",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "qris",
+    "keterangan": "warteg",
+    "nominal": 14000
+  },
+  {
+    "id": 21,
+    "tanggal": "2026-10-05",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 22,
+    "tanggal": "2026-10-05",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "jajan",
+    "metode_bayar": "qris",
+    "keterangan": "kopi",
+    "nominal": 10000
+  },
+  {
+    "id": 23,
+    "tanggal": "2026-10-05",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "makan malem",
+    "nominal": 15000
+  },
+  {
+    "id": 24,
+    "tanggal": "2026-10-06",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "nasi uduk",
+    "nominal": 12000
+  },
+  {
+    "id": 25,
+    "tanggal": "2026-10-06",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 26,
+    "tanggal": "2026-10-06",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "jajan",
+    "metode_bayar": "cash",
+    "keterangan": "warung madura",
+    "nominal": 8000
+  },
+  {
+    "id": 27,
+    "tanggal": "2026-10-06",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "qris",
+    "keterangan": "nasi padang",
+    "nominal": 16000
+  },
+  {
+    "id": 28,
+    "tanggal": "2026-10-07",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "gorengan",
+    "metode_bayar": "cash",
+    "keterangan": "gorengan",
+    "nominal": 6000
+  },
+  {
+    "id": 29,
+    "tanggal": "2026-10-07",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "qris",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 30,
+    "tanggal": "2026-10-07",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "mie ayam",
+    "nominal": 15000
+  },
+  {
+    "id": 31,
+    "tanggal": "2026-10-07",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "pulsa",
+    "metode_bayar": "mbanking",
+    "keterangan": "paket data",
+    "nominal": 50000
+  },
+  {
+    "id": 32,
+    "tanggal": "2026-10-07",
+    "tipe_transaksi": "pemasukan",
+    "kategori": "grab",
+    "metode_bayar": "saldo",
+    "keterangan": "grab",
+    "nominal": 195000
+  },
+  {
+    "id": 33,
+    "tanggal": "2026-10-08",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "nasi padang",
+    "nominal": 14000
+  },
+  {
+    "id": 34,
+    "tanggal": "2026-10-08",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 35,
+    "tanggal": "2026-10-08",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "jajan",
+    "metode_bayar": "qris",
+    "keterangan": "es teh",
+    "nominal": 5000
+  },
+  {
+    "id": 36,
+    "tanggal": "2026-10-08",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "pecel lele",
+    "nominal": 18000
+  },
+  {
+    "id": 37,
+    "tanggal": "2026-10-08",
+    "tipe_transaksi": "pemasukan",
+    "kategori": "grab",
+    "metode_bayar": "saldo",
+    "keterangan": "grab",
+    "nominal": 230000
+  },
+  {
+    "id": 38,
+    "tanggal": "2026-10-09",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "lontong sayur",
+    "nominal": 12000
+  },
+  {
+    "id": 39,
+    "tanggal": "2026-10-09",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 25000
+  },
+  {
+    "id": 40,
+    "tanggal": "2026-10-09",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "jajan",
+    "metode_bayar": "cash",
+    "keterangan": "warung madura",
+    "nominal": 7000
+  },
+  {
+    "id": 41,
+    "tanggal": "2026-10-09",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "qris",
+    "keterangan": "warteg",
+    "nominal": 16000
+  },
+  {
+    "id": 42,
+    "tanggal": "2026-10-10",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "JalanJalan",
+    "metode_bayar": "cash",
+    "keterangan": "Bandung",
+    "nominal": 200000
+  },
+  {
+    "id": 43,
+    "tanggal": "2026-10-10",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "JalanJalan",
+    "metode_bayar": "cash",
+    "keterangan": "Bandung",
+    "nominal": 750000
+  },
+  {
+    "id": 44,
+    "tanggal": "2026-10-10",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "gorengan",
+    "metode_bayar": "cash",
+    "keterangan": "gorengan",
+    "nominal": 7000
+  },
+  {
+    "id": 45,
+    "tanggal": "2026-10-10",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "qris",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 46,
+    "tanggal": "2026-10-10",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "soto ayam",
+    "nominal": 15000
+  },
+  {
+    "id": 47,
+    "tanggal": "2026-10-10",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "nasi goreng",
+    "nominal": 15000
+  },
+  {
+    "id": 48,
+    "tanggal": "2026-10-10",
+    "tipe_transaksi": "pemasukan",
+    "kategori": "grab",
+    "metode_bayar": "saldo",
+    "keterangan": "grab",
+    "nominal": 275000
+  },
+  {
+    "id": 49,
+    "tanggal": "2026-10-11",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "bubur ayam",
+    "nominal": 10000
+  },
+  {
+    "id": 50,
+    "tanggal": "2026-10-11",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 51,
+    "tanggal": "2026-10-11",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "jajan",
+    "metode_bayar": "qris",
+    "keterangan": "jajan",
+    "nominal": 12000
+  },
+  {
+    "id": 52,
+    "tanggal": "2026-10-11",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "nasi padang",
+    "nominal": 15000
+  },
+  {
+    "id": 53,
+    "tanggal": "2026-10-11",
+    "tipe_transaksi": "pemasukan",
+    "kategori": "grab",
+    "metode_bayar": "saldo",
+    "keterangan": "grab",
+    "nominal": 190000
+  },
+  {
+    "id": 54,
+    "tanggal": "2026-10-12",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "nasi uduk",
+    "nominal": 12000
+  },
+  {
+    "id": 55,
+    "tanggal": "2026-10-12",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 56,
+    "tanggal": "2026-10-12",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "jajan",
+    "metode_bayar": "cash",
+    "keterangan": "warung madura",
+    "nominal": 6000
+  },
+  {
+    "id": 57,
+    "tanggal": "2026-10-12",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "qris",
+    "keterangan": "warteg",
+    "nominal": 14000
+  },
+  {
+    "id": 58,
+    "tanggal": "2026-10-13",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "gorengan",
+    "metode_bayar": "cash",
+    "keterangan": "gorengan",
+    "nominal": 5000
+  },
+  {
+    "id": 59,
+    "tanggal": "2026-10-13",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "qris",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 60,
+    "tanggal": "2026-10-13",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "nasi padang",
+    "nominal": 14000
+  },
+  {
+    "id": 61,
+    "tanggal": "2026-10-13",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "jajan",
+    "metode_bayar": "cash",
+    "keterangan": "cilok",
+    "nominal": 5000
+  },
+  {
+    "id": 62,
+    "tanggal": "2026-10-14",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "soto mie",
+    "nominal": 15000
+  },
+  {
+    "id": 63,
+    "tanggal": "2026-10-14",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 64,
+    "tanggal": "2026-10-14",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "jajan",
+    "metode_bayar": "qris",
+    "keterangan": "jajan",
+    "nominal": 10000
+  },
+  {
+    "id": 65,
+    "tanggal": "2026-10-14",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "pecel lele",
+    "nominal": 17000
+  },
+  {
+    "id": 66,
+    "tanggal": "2026-10-14",
+    "tipe_transaksi": "pemasukan",
+    "kategori": "grab",
+    "metode_bayar": "saldo",
+    "keterangan": "grab",
+    "nominal": 225000
+  },
+  {
+    "id": 67,
+    "tanggal": "2026-10-15",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "kosan",
+    "metode_bayar": "mbanking",
+    "keterangan": "kosan",
+    "nominal": 550000
+  },
+  {
+    "id": 68,
+    "tanggal": "2026-10-15",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "lontong sayur",
+    "nominal": 12000
+  },
+  {
+    "id": 69,
+    "tanggal": "2026-10-15",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 70,
+    "tanggal": "2026-10-15",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "servis",
+    "metode_bayar": "cash",
+    "keterangan": "tambal ban",
+    "nominal": 15000
+  },
+  {
+    "id": 71,
+    "tanggal": "2026-10-15",
+    "tipe_transaksi": "pemasukan",
+    "kategori": "Uang bulanan",
+    "metode_bayar": "mbanking",
+    "keterangan": "bulanan",
+    "nominal": 1200000
+  },
+  {
+    "id": 72,
+    "tanggal": "2026-10-15",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "qris",
+    "keterangan": "nasi padang",
+    "nominal": 15000
+  },
+  {
+    "id": 73,
+    "tanggal": "2026-10-15",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "pulsa",
+    "metode_bayar": "saldo",
+    "keterangan": "paket data",
+    "nominal": 40000
+  },
+  {
+    "id": 74,
+    "tanggal": "2026-10-15",
+    "tipe_transaksi": "pemasukan",
+    "kategori": "grab",
+    "metode_bayar": "saldo",
+    "keterangan": "grab",
+    "nominal": 190000
+  },
+  {
+    "id": 75,
+    "tanggal": "2026-10-16",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "gorengan",
+    "metode_bayar": "cash",
+    "keterangan": "gorengan",
+    "nominal": 6000
+  },
+  {
+    "id": 76,
+    "tanggal": "2026-10-16",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "qris",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 77,
+    "tanggal": "2026-10-16",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "warteg",
+    "nominal": 15000
+  },
+  {
+    "id": 78,
+    "tanggal": "2026-10-16",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "jajan",
+    "metode_bayar": "cash",
+    "keterangan": "warung madura",
+    "nominal": 5000
+  },
+  {
+    "id": 79,
+    "tanggal": "2026-10-17",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "bubur ayam",
+    "nominal": 10000
+  },
+  {
+    "id": 80,
+    "tanggal": "2026-10-17",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 81,
+    "tanggal": "2026-10-17",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "token",
+    "metode_bayar": "saldo",
+    "keterangan": "listrik",
+    "nominal": 50000
+  },
+  {
+    "id": 82,
+    "tanggal": "2026-10-17",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "jajan",
+    "metode_bayar": "qris",
+    "keterangan": "jajan",
+    "nominal": 12000
+  },
+  {
+    "id": 83,
+    "tanggal": "2026-10-17",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "ayam geprek",
+    "nominal": 16000
+  },
+  {
+    "id": 84,
+    "tanggal": "2026-10-17",
+    "tipe_transaksi": "pemasukan",
+    "kategori": "grab",
+    "metode_bayar": "saldo",
+    "keterangan": "grab",
+    "nominal": 135000
+  },
+  {
+    "id": 85,
+    "tanggal": "2026-10-18",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "nasi uduk",
+    "nominal": 12000
+  },
+  {
+    "id": 86,
+    "tanggal": "2026-10-18",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 87,
+    "tanggal": "2026-10-18",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "gorengan",
+    "metode_bayar": "cash",
+    "keterangan": "gorengan",
+    "nominal": 5000
+  },
+  {
+    "id": 88,
+    "tanggal": "2026-10-18",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "nasi goreng",
+    "nominal": 15000
+  },
+  {
+    "id": 89,
+    "tanggal": "2026-10-18",
+    "tipe_transaksi": "pemasukan",
+    "kategori": "grab",
+    "metode_bayar": "saldo",
+    "keterangan": "grab",
+    "nominal": 155000
+  },
+  {
+    "id": 90,
+    "tanggal": "2026-10-19",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "nasi padang",
+    "nominal": 14000
+  },
+  {
+    "id": 91,
+    "tanggal": "2026-10-19",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "qris",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 92,
+    "tanggal": "2026-10-19",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "jajan",
+    "metode_bayar": "cash",
+    "keterangan": "warung madura",
+    "nominal": 6000
+  },
+  {
+    "id": 93,
+    "tanggal": "2026-10-19",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "qris",
+    "keterangan": "warteg",
+    "nominal": 15000
+  },
+  {
+    "id": 94,
+    "tanggal": "2026-10-20",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "mie ayam",
+    "nominal": 15000
+  },
+  {
+    "id": 95,
+    "tanggal": "2026-10-20",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 96,
+    "tanggal": "2026-10-20",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "JalanJalan",
+    "metode_bayar": "cash",
+    "keterangan": "\"jalan\"\"\"",
+    "nominal": 300000
+  },
+  {
+    "id": 97,
+    "tanggal": "2026-10-20",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "servis",
+    "metode_bayar": "qris",
+    "keterangan": "ganti oli",
+    "nominal": 65000
+  },
+  {
+    "id": 98,
+    "tanggal": "2026-10-20",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "pecel lele",
+    "nominal": 18000
+  },
+  {
+    "id": 99,
+    "tanggal": "2026-10-21",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "gorengan",
+    "metode_bayar": "cash",
+    "keterangan": "gorengan",
+    "nominal": 6000
+  },
+  {
+    "id": 100,
+    "tanggal": "2026-10-21",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 101,
+    "tanggal": "2026-10-21",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "nasi padang",
+    "nominal": 15000
+  },
+  {
+    "id": 102,
+    "tanggal": "2026-10-21",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "jajan",
+    "metode_bayar": "cash",
+    "keterangan": "warung madura",
+    "nominal": 5000
+  },
+  {
+    "id": 103,
+    "tanggal": "2026-10-21",
+    "tipe_transaksi": "pemasukan",
+    "kategori": "grab",
+    "metode_bayar": "saldo",
+    "keterangan": "grab",
+    "nominal": 165000
+  },
+  {
+    "id": 104,
+    "tanggal": "2026-10-22",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "bubur ayam",
+    "nominal": 10000
+  },
+  {
+    "id": 105,
+    "tanggal": "2026-10-22",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "qris",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 106,
+    "tanggal": "2026-10-22",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "jajan",
+    "metode_bayar": "qris",
+    "keterangan": "jajan",
+    "nominal": 10000
+  },
+  {
+    "id": 107,
+    "tanggal": "2026-10-22",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "warteg",
+    "nominal": 14000
+  },
+  {
+    "id": 108,
+    "tanggal": "2026-10-22",
+    "tipe_transaksi": "pemasukan",
+    "kategori": "grab",
+    "metode_bayar": "saldo",
+    "keterangan": "grab",
+    "nominal": 205000
+  },
+  {
+    "id": 109,
+    "tanggal": "2026-10-23",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "nasi uduk",
+    "nominal": 12000
+  },
+  {
+    "id": 110,
+    "tanggal": "2026-10-23",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 111,
+    "tanggal": "2026-10-23",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "jajan",
+    "metode_bayar": "cash",
+    "keterangan": "gorengan",
+    "nominal": 5000
+  },
+  {
+    "id": 112,
+    "tanggal": "2026-10-23",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "nasi padang",
+    "nominal": 15000
+  },
+  {
+    "id": 113,
+    "tanggal": "2026-10-24",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "gorengan",
+    "metode_bayar": "cash",
+    "keterangan": "gorengan",
+    "nominal": 6000
+  },
+  {
+    "id": 114,
+    "tanggal": "2026-10-24",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 115,
+    "tanggal": "2026-10-24",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "qris",
+    "keterangan": "soto mie",
+    "nominal": 16000
+  },
+  {
+    "id": 116,
+    "tanggal": "2026-10-24",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "jajan",
+    "metode_bayar": "cash",
+    "keterangan": "warung madura",
+    "nominal": 6000
+  },
+  {
+    "id": 117,
+    "tanggal": "2026-10-24",
+    "tipe_transaksi": "pemasukan",
+    "kategori": "grab",
+    "metode_bayar": "saldo",
+    "keterangan": "grab",
+    "nominal": 270000
+  },
+  {
+    "id": 118,
+    "tanggal": "2026-10-25",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "lontong sayur",
+    "nominal": 12000
+  },
+  {
+    "id": 119,
+    "tanggal": "2026-10-25",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "qris",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 120,
+    "tanggal": "2026-10-25",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "pulsa",
+    "metode_bayar": "mbanking",
+    "keterangan": "paket data",
+    "nominal": 50000
+  },
+  {
+    "id": 121,
+    "tanggal": "2026-10-25",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "nasi padang",
+    "nominal": 16000
+  },
+  {
+    "id": 122,
+    "tanggal": "2026-10-25",
+    "tipe_transaksi": "pemasukan",
+    "kategori": "grab",
+    "metode_bayar": "saldo",
+    "keterangan": "grab",
+    "nominal": 140000
+  },
+  {
+    "id": 123,
+    "tanggal": "2026-10-26",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "bubur ayam",
+    "nominal": 10000
+  },
+  {
+    "id": 124,
+    "tanggal": "2026-10-26",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 125,
+    "tanggal": "2026-10-26",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "jajan",
+    "metode_bayar": "cash",
+    "keterangan": "warung madura",
+    "nominal": 5000
+  },
+  {
+    "id": 126,
+    "tanggal": "2026-10-26",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "nasi padang",
+    "nominal": 14000
+  },
+  {
+    "id": 127,
+    "tanggal": "2026-10-27",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "gorengan",
+    "metode_bayar": "cash",
+    "keterangan": "gorengan",
+    "nominal": 5000
+  },
+  {
+    "id": 128,
+    "tanggal": "2026-10-27",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 129,
+    "tanggal": "2026-10-27",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "qris",
+    "keterangan": "warteg",
+    "nominal": 15000
+  },
+  {
+    "id": 130,
+    "tanggal": "2026-10-27",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "jajan",
+    "metode_bayar": "qris",
+    "keterangan": "jajan",
+    "nominal": 5000
+  },
+  {
+    "id": 131,
+    "tanggal": "2026-10-28",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "nasi uduk",
+    "nominal": 12000
+  },
+  {
+    "id": 132,
+    "tanggal": "2026-10-28",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "qris",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 133,
+    "tanggal": "2026-10-28",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "jajan",
+    "metode_bayar": "cash",
+    "keterangan": "warung madura",
+    "nominal": 6000
+  },
+  {
+    "id": 134,
+    "tanggal": "2026-10-28",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "nasi goreng",
+    "nominal": 15000
+  },
+  {
+    "id": 135,
+    "tanggal": "2026-10-28",
+    "tipe_transaksi": "pemasukan",
+    "kategori": "grab",
+    "metode_bayar": "saldo",
+    "keterangan": "grab",
+    "nominal": 100000
+  },
+  {
+    "id": 136,
+    "tanggal": "2026-10-29",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "soto ayam",
+    "nominal": 15000
+  },
+  {
+    "id": 137,
+    "tanggal": "2026-10-29",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 138,
+    "tanggal": "2026-10-29",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "gorengan",
+    "metode_bayar": "cash",
+    "keterangan": "gorengan",
+    "nominal": 6000
+  },
+  {
+    "id": 139,
+    "tanggal": "2026-10-29",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "nasi padang",
+    "nominal": 15000
+  },
+  {
+    "id": 140,
+    "tanggal": "2026-10-29",
+    "tipe_transaksi": "pemasukan",
+    "kategori": "grab",
+    "metode_bayar": "saldo",
+    "keterangan": "grab",
+    "nominal": 200000
+  },
+  {
+    "id": 141,
+    "tanggal": "2026-10-30",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "mie ayam",
+    "nominal": 15000
+  },
+  {
+    "id": 142,
+    "tanggal": "2026-10-30",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 143,
+    "tanggal": "2026-10-30",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "jajan",
+    "metode_bayar": "cash",
+    "keterangan": "warung madura",
+    "nominal": 7000
+  },
+  {
+    "id": 144,
+    "tanggal": "2026-10-30",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "qris",
+    "keterangan": "pecel lele",
+    "nominal": 18000
+  },
+  {
+    "id": 145,
+    "tanggal": "2026-10-30",
+    "tipe_transaksi": "pemasukan",
+    "kategori": "grab",
+    "metode_bayar": "saldo",
+    "keterangan": "grab",
+    "nominal": 175000
+  },
+  {
+    "id": 146,
+    "tanggal": "2026-10-31",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "gorengan",
+    "metode_bayar": "cash",
+    "keterangan": "gorengan",
+    "nominal": 5000
+  },
+  {
+    "id": 147,
+    "tanggal": "2026-10-31",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 148,
+    "tanggal": "2026-10-31",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "nasi padang",
+    "nominal": 15000
+  },
+  {
+    "id": 149,
+    "tanggal": "2026-10-31",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "jajan",
+    "metode_bayar": "qris",
+    "keterangan": "jajan",
+    "nominal": 15000
+  },
+  {
+    "id": 150,
+    "tanggal": "2026-10-31",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "warteg",
+    "nominal": 15000
+  },
+  {
+    "id": 151,
+    "tanggal": "2026-10-31",
+    "tipe_transaksi": "pemasukan",
+    "kategori": "grab",
+    "metode_bayar": "saldo",
+    "keterangan": "grab",
+    "nominal": 150000
+  },
+  {
+    "id": 152,
+    "tanggal": "2026-11-01",
+    "tipe_transaksi": "pemasukan",
+    "kategori": "sisa bulan lalu",
+    "metode_bayar": "mbanking",
+    "keterangan": "sisa",
+    "nominal": 1072000
+  },
+  {
+    "id": 153,
+    "tanggal": "2026-11-01",
+    "tipe_transaksi": "pemasukan",
+    "kategori": "grab",
+    "metode_bayar": "saldo",
+    "keterangan": "grab",
+    "nominal": 100000
+  },
+  {
+    "id": 154,
+    "tanggal": "2026-11-01",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "saldo",
+    "keterangan": "mie ayam",
+    "nominal": 18000
+  },
+  {
+    "id": 155,
+    "tanggal": "2026-11-01",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 156,
+    "tanggal": "2026-11-01",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "qris",
+    "keterangan": "warteg",
+    "nominal": 20000
+  },
+  {
+    "id": 157,
+    "tanggal": "2026-11-02",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 158,
+    "tanggal": "2026-11-02",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "qris",
+    "keterangan": "pecel lele",
+    "nominal": 21000
+  },
+  {
+    "id": 159,
+    "tanggal": "2026-11-03",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "pulsa",
+    "metode_bayar": "mbanking",
+    "keterangan": "paket data",
+    "nominal": 30000
+  },
+  {
+    "id": 160,
+    "tanggal": "2026-11-03",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "qris",
+    "keterangan": "warteg",
+    "nominal": 15000
+  },
+  {
+    "id": 161,
+    "tanggal": "2026-11-04",
+    "tipe_transaksi": "pemasukan",
+    "kategori": "grab",
+    "metode_bayar": "saldo",
+    "keterangan": "grab",
+    "nominal": 100000
+  },
+  {
+    "id": 162,
+    "tanggal": "2026-11-04",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "token",
+    "metode_bayar": "mbanking",
+    "keterangan": "token listrik",
+    "nominal": 20000
+  },
+  {
+    "id": 163,
+    "tanggal": "2026-11-04",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "qris",
+    "keterangan": "nasi padang",
+    "nominal": 12000
+  },
+  {
+    "id": 164,
+    "tanggal": "2026-11-05",
+    "tipe_transaksi": "pemasukan",
+    "kategori": "grab",
+    "metode_bayar": "saldo",
+    "keterangan": "orderan",
+    "nominal": 150000
+  },
+  {
+    "id": 165,
+    "tanggal": "2026-11-05",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "jajan",
+    "metode_bayar": "mbanking",
+    "keterangan": "es teh",
+    "nominal": 5000
+  },
+  {
+    "id": 166,
+    "tanggal": "2026-11-06",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "qris",
+    "keterangan": "nasi padang",
+    "nominal": 13000
+  },
+  {
+    "id": 167,
+    "tanggal": "2026-11-07",
+    "tipe_transaksi": "pemasukan",
+    "kategori": "grab",
+    "metode_bayar": "saldo",
+    "keterangan": "grab",
+    "nominal": 100000
+  },
+  {
+    "id": 168,
+    "tanggal": "2026-11-07",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "nasi padang",
+    "nominal": 13000
+  },
+  {
+    "id": 169,
+    "tanggal": "2026-11-07",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "warteg",
+    "nominal": 15000
+  },
+  {
+    "id": 170,
+    "tanggal": "2026-11-07",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "jajan",
+    "metode_bayar": "qris",
+    "keterangan": "snack",
+    "nominal": 15000
+  },
+  {
+    "id": 171,
+    "tanggal": "2026-11-08",
+    "tipe_transaksi": "pemasukan",
+    "kategori": "grab",
+    "metode_bayar": "saldo",
+    "keterangan": "grab",
+    "nominal": 100000
+  },
+  {
+    "id": 172,
+    "tanggal": "2026-11-08",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "nasi padang",
+    "nominal": 13000
+  },
+  {
+    "id": 173,
+    "tanggal": "2026-11-08",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "qris",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 174,
+    "tanggal": "2026-11-09",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 175,
+    "tanggal": "2026-11-09",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "qris",
+    "keterangan": "warteg",
+    "nominal": 20000
+  },
+  {
+    "id": 176,
+    "tanggal": "2026-11-10",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 177,
+    "tanggal": "2026-11-10",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "nasi padang",
+    "nominal": 15000
+  },
+  {
+    "id": 178,
+    "tanggal": "2026-11-10",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 179,
+    "tanggal": "2026-11-10",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "mbanking",
+    "keterangan": "ayam geprek",
+    "nominal": 15000
+  },
+  {
+    "id": 180,
+    "tanggal": "2026-11-10",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 181,
+    "tanggal": "2026-11-10",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "qris",
+    "keterangan": "warteg",
+    "nominal": 20000
+  },
+  {
+    "id": 182,
+    "tanggal": "2026-11-11",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "qris",
+    "keterangan": "pecel lele",
+    "nominal": 20000
+  },
+  {
+    "id": 183,
+    "tanggal": "2026-11-12",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "qris",
+    "keterangan": "mie ayam",
+    "nominal": 12000
+  },
+  {
+    "id": 184,
+    "tanggal": "2026-11-12",
+    "tipe_transaksi": "pemasukan",
+    "kategori": "grab",
+    "metode_bayar": "saldo",
+    "keterangan": "grab",
+    "nominal": 100000
+  },
+  {
+    "id": 185,
+    "tanggal": "2026-11-12",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "jajan",
+    "metode_bayar": "cash",
+    "keterangan": "es teh",
+    "nominal": 5000
+  },
+  {
+    "id": 186,
+    "tanggal": "2026-11-13",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "qris",
+    "keterangan": "ayam geprek",
+    "nominal": 20000
+  },
+  {
+    "id": 187,
+    "tanggal": "2026-11-14",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "qris",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 188,
+    "tanggal": "2026-11-14",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "jajan",
+    "metode_bayar": "qris",
+    "keterangan": "warung madura",
+    "nominal": 15000
+  },
+  {
+    "id": 189,
+    "tanggal": "2026-11-14",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "jajan",
+    "metode_bayar": "qris",
+    "keterangan": "warung madura",
+    "nominal": 5000
+  },
+  {
+    "id": 190,
+    "tanggal": "2026-11-15",
+    "tipe_transaksi": "pemasukan",
+    "kategori": "uang bulanan",
+    "metode_bayar": "saldo",
+    "keterangan": "transfer orang tua",
+    "nominal": 1200000
+  },
+  {
+    "id": 191,
+    "tanggal": "2026-11-15",
+    "tipe_transaksi": "pemasukan",
+    "kategori": "grab",
+    "metode_bayar": "saldo",
+    "keterangan": "grab",
+    "nominal": 200000
+  },
+  {
+    "id": 192,
+    "tanggal": "2026-11-15",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 193,
+    "tanggal": "2026-11-15",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "mbanking",
+    "keterangan": "pecel lele",
+    "nominal": 18000
+  },
+  {
+    "id": 194,
+    "tanggal": "2026-11-15",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "kosan",
+    "metode_bayar": "qris",
+    "keterangan": "bayar kosan",
+    "nominal": 550000
+  },
+  {
+    "id": 195,
+    "tanggal": "2026-11-15",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "jajan",
+    "metode_bayar": "cash",
+    "keterangan": "snack",
+    "nominal": 5000
+  },
+  {
+    "id": 196,
+    "tanggal": "2026-11-16",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bayaran",
+    "metode_bayar": "mbanking",
+    "keterangan": "bayaran kuliah",
+    "nominal": 400000
+  },
+  {
+    "id": 197,
+    "tanggal": "2026-11-16",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "nasi padang",
+    "nominal": 12000
+  },
+  {
+    "id": 198,
+    "tanggal": "2026-11-16",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 199,
+    "tanggal": "2026-11-16",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "nasi padang",
+    "nominal": 13000
+  },
+  {
+    "id": 200,
+    "tanggal": "2026-11-17",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 201,
+    "tanggal": "2026-11-17",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "warteg",
+    "nominal": 12000
+  },
+  {
+    "id": 202,
+    "tanggal": "2026-11-18",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 203,
+    "tanggal": "2026-11-18",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "qris",
+    "keterangan": "nasi padang",
+    "nominal": 14000
+  },
+  {
+    "id": 204,
+    "tanggal": "2026-11-18",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "warteg",
+    "nominal": 12000
+  },
+  {
+    "id": 205,
+    "tanggal": "2026-11-19",
+    "tipe_transaksi": "pemasukan",
+    "kategori": "grab",
+    "metode_bayar": "saldo",
+    "keterangan": "grab",
+    "nominal": 125000
+  },
+  {
+    "id": 206,
+    "tanggal": "2026-11-19",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 207,
+    "tanggal": "2026-11-19",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "qris",
+    "keterangan": "pecel lele",
+    "nominal": 18000
+  },
+  {
+    "id": 208,
+    "tanggal": "2026-11-19",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "jajan",
+    "metode_bayar": "qris",
+    "keterangan": "warung madura",
+    "nominal": 8000
+  },
+  {
+    "id": 209,
+    "tanggal": "2026-11-20",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 210,
+    "tanggal": "2026-11-20",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "warteg",
+    "nominal": 13000
+  },
+  {
+    "id": 211,
+    "tanggal": "2026-11-20",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "qris",
+    "keterangan": "mie ayam",
+    "nominal": 12000
+  },
+  {
+    "id": 212,
+    "tanggal": "2026-11-21",
+    "tipe_transaksi": "pemasukan",
+    "kategori": "grab",
+    "metode_bayar": "saldo",
+    "keterangan": "grab",
+    "nominal": 150000
+  },
+  {
+    "id": 213,
+    "tanggal": "2026-11-21",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "qris",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 214,
+    "tanggal": "2026-11-21",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "nasi padang",
+    "nominal": 15000
+  },
+  {
+    "id": 215,
+    "tanggal": "2026-11-21",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "jajan",
+    "metode_bayar": "qris",
+    "keterangan": "snack",
+    "nominal": 10000
+  },
+  {
+    "id": 216,
+    "tanggal": "2026-11-22",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 217,
+    "tanggal": "2026-11-22",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "warteg",
+    "nominal": 14000
+  },
+  {
+    "id": 218,
+    "tanggal": "2026-11-22",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "jajan",
+    "metode_bayar": "cash",
+    "keterangan": "es teh",
+    "nominal": 5000
+  },
+  {
+    "id": 219,
+    "tanggal": "2026-11-23",
+    "tipe_transaksi": "pemasukan",
+    "kategori": "grab",
+    "metode_bayar": "saldo",
+    "keterangan": "grab",
+    "nominal": 100000
+  },
+  {
+    "id": 220,
+    "tanggal": "2026-11-23",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "pulsa",
+    "metode_bayar": "mbanking",
+    "keterangan": "paket data",
+    "nominal": 30000
+  },
+  {
+    "id": 221,
+    "tanggal": "2026-11-23",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 222,
+    "tanggal": "2026-11-23",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "qris",
+    "keterangan": "ayam geprek",
+    "nominal": 16000
+  },
+  {
+    "id": 223,
+    "tanggal": "2026-11-24",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 224,
+    "tanggal": "2026-11-24",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "nasi padang",
+    "nominal": 13000
+  },
+  {
+    "id": 225,
+    "tanggal": "2026-11-24",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "qris",
+    "keterangan": "warteg",
+    "nominal": 13000
+  },
+  {
+    "id": 226,
+    "tanggal": "2026-11-25",
+    "tipe_transaksi": "pemasukan",
+    "kategori": "grab",
+    "metode_bayar": "saldo",
+    "keterangan": "grab",
+    "nominal": 130000
+  },
+  {
+    "id": 227,
+    "tanggal": "2026-11-25",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 228,
+    "tanggal": "2026-11-25",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "pecel lele",
+    "nominal": 17000
+  },
+  {
+    "id": 229,
+    "tanggal": "2026-11-25",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "jajan",
+    "metode_bayar": "qris",
+    "keterangan": "warung madura",
+    "nominal": 7000
+  },
+  {
+    "id": 230,
+    "tanggal": "2026-11-26",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 231,
+    "tanggal": "2026-11-26",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "qris",
+    "keterangan": "nasi padang",
+    "nominal": 14000
+  },
+  {
+    "id": 232,
+    "tanggal": "2026-11-26",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "warteg",
+    "nominal": 12000
+  },
+  {
+    "id": 233,
+    "tanggal": "2026-11-26",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "jajan",
+    "metode_bayar": "cash",
+    "keterangan": "gorengan",
+    "nominal": 5000
+  },
+  {
+    "id": 234,
+    "tanggal": "2026-11-27",
+    "tipe_transaksi": "pemasukan",
+    "kategori": "grab",
+    "metode_bayar": "saldo",
+    "keterangan": "grab",
+    "nominal": 140000
+  },
+  {
+    "id": 235,
+    "tanggal": "2026-11-27",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "qris",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 236,
+    "tanggal": "2026-11-27",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "mie ayam",
+    "nominal": 13000
+  },
+  {
+    "id": 237,
+    "tanggal": "2026-11-27",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "jajan",
+    "metode_bayar": "qris",
+    "keterangan": "es teh",
+    "nominal": 6000
+  },
+  {
+    "id": 238,
+    "tanggal": "2026-11-28",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 239,
+    "tanggal": "2026-11-28",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "warteg",
+    "nominal": 14000
+  },
+  {
+    "id": 240,
+    "tanggal": "2026-11-28",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "qris",
+    "keterangan": "nasi padang",
+    "nominal": 15000
+  },
+  {
+    "id": 241,
+    "tanggal": "2026-11-29",
+    "tipe_transaksi": "pemasukan",
+    "kategori": "grab",
+    "metode_bayar": "saldo",
+    "keterangan": "grab",
+    "nominal": 160000
+  },
+  {
+    "id": 242,
+    "tanggal": "2026-11-29",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 243,
+    "tanggal": "2026-11-29",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "qris",
+    "keterangan": "pecel lele",
+    "nominal": 18000
+  },
+  {
+    "id": 244,
+    "tanggal": "2026-11-29",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "jajan",
+    "metode_bayar": "cash",
+    "keterangan": "snack",
+    "nominal": 8000
+  },
+  {
+    "id": 245,
+    "tanggal": "2026-11-30",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "bensin",
+    "metode_bayar": "cash",
+    "keterangan": "bensin",
+    "nominal": 20000
+  },
+  {
+    "id": 246,
+    "tanggal": "2026-11-30",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "cash",
+    "keterangan": "warteg",
+    "nominal": 12000
+  },
+  {
+    "id": 247,
+    "tanggal": "2026-11-30",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "makan",
+    "metode_bayar": "qris",
+    "keterangan": "nasi padang",
+    "nominal": 14000
+  },
+  {
+    "id": 248,
+    "tanggal": "2026-11-30",
+    "tipe_transaksi": "pengeluaran",
+    "kategori": "jajan",
+    "metode_bayar": "cash",
+    "keterangan": "gorengan",
+    "nominal": 5000
+  }
+]
